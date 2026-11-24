@@ -53,3 +53,20 @@
 - skipped BHP 09:50: skipped, Time Machine Strongly toward the stop (8.1/41.2/50.7)
 - skipped NTES 10:50: skipped, Time Machine Strongly toward the stop (0.2/11.4/88.4)
 - **Day total: -16.75** on 2 trade(s). Checked 7 breakouts.
+
+### 2026-11-23 (list from 2026-11-20 close; shadow mode, no orders)
+- PBR bought 09:50 at 16.11, stop 15.99, target 16.35, 46 shares, Time Machine Close to break-even (26.3/65.2/8.5): stop, -5.52
+- GLBE bought 10:45 at 34.99, stop 34.53, target 35.91, 21 shares, Time Machine Close to break-even (18.4/40.6/40.9): stop, -9.66
+- skipped PEP 10:35: skipped, Time Machine Strongly toward the stop (6.8/38.0/55.2)
+- skipped NTES 10:35: skipped, Time Machine Leans toward the stop (20.6/53.3/26.1)
+- skipped DLB 10:35: skipped, Time Machine Leans toward the stop (19.6/60.4/20.1)
+- skipped B 10:40: skipped, Time Machine Strongly toward the stop (2.6/27.7/69.6)
+- skipped NTNX 10:40: skipped, Time Machine Leans toward the stop (14.0/47.5/38.5)
+- skipped PPLI 10:40: skipped, Time Machine Leans toward the stop (15.8/46.5/37.8)
+- skipped CMG 13:10: skipped, Time Machine Strongly toward the stop (8.3/47.1/44.5)
+- skipped GWRE 13:10: skipped, Time Machine Strongly toward the stop (0.6/19.7/79.7)
+- skipped NTR 13:10: skipped, Time Machine Strongly toward the stop (4.9/41.1/54.1)
+- skipped C 13:25: skipped, Time Machine Strongly toward the stop (0.7/15.1/84.2)
+- skipped ACIW 13:30: skipped, Time Machine Strongly toward the stop (1.5/12.9/85.6)
+- skipped QMCO 15:25: skipped, Time Machine Strongly toward the stop (0.1/13.2/86.7)
+- **Day total: -15.18** on 2 trade(s). Checked 14 breakouts.
