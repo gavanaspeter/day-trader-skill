@@ -70,3 +70,27 @@
 - skipped ACIW 13:30: skipped, Time Machine Strongly toward the stop (1.5/12.9/85.6)
 - skipped QMCO 15:25: skipped, Time Machine Strongly toward the stop (0.1/13.2/86.7)
 - **Day total: -15.18** on 2 trade(s). Checked 14 breakouts.
+
+### 2026-11-24 (list from 2026-11-23 close; shadow mode, no orders)
+- PATH bought 09:50 at 11.92, stop 11.76, target 12.24, 62 shares, Time Machine Close to break-even (23.3/58.3/18.3): target, +19.84
+- TENB bought 12:10 at 46.69, stop 45.98, target 48.11, 16 shares, Time Machine Close to break-even (17.9/37.7/44.4): stop, -11.36
+- skipped NFLX 09:50: skipped, Time Machine Strongly toward the stop (4.5/46.3/49.2)
+- skipped MDT 09:50: skipped, Time Machine Strongly toward the stop (0.0/0.9/99.1)
+- skipped BAC 09:50: skipped, Time Machine Strongly toward the stop (11.5/56.8/31.7)
+- skipped NOW 09:50: skipped, Time Machine Strongly toward the stop (8.8/53.4/37.8)
+- skipped SCHW 09:50: skipped, Time Machine Strongly toward the stop (5.6/43.5/51.0)
+- skipped NEM 09:50: skipped, Time Machine Strongly toward the stop (7.5/42.1/50.4)
+- skipped SHOP 09:50: skipped, Time Machine Leans toward the stop (11.0/48.6/40.3)
+- skipped AKAM 09:50: skipped, Time Machine Leans toward the stop (11.6/45.6/42.8)
+- skipped CDE 09:50: skipped, Time Machine Strongly toward the stop (11.3/51.9/36.9)
+- skipped TEAM 09:50: skipped, Time Machine Strongly toward the stop (2.2/26.8/70.9)
+- skipped U 09:50: skipped, Time Machine Strongly toward the stop (5.9/28.2/65.8)
+- skipped FSLR 09:50: skipped, Time Machine Leans toward the stop (17.4/61.9/20.7)
+- skipped RDDT 09:50: skipped, Time Machine Leans toward the stop (19.9/55.0/25.1)
+- skipped VTRS 14:10: skipped, Time Machine Strongly toward the stop (3.8/29.0/67.2)
+- skipped REPL 14:10: skipped, Time Machine Strongly toward the stop (0.1/4.3/95.6)
+- skipped CMP 14:10: skipped, Time Machine no verdict (?)
+- skipped OLMA 14:20: skipped, Time Machine Strongly toward the stop (0.0/3.2/96.8)
+- skipped ELVN 14:45: skipped, Time Machine Strongly toward the stop (0.0/1.6/98.4)
+- skipped MARA 15:10: skipped, Time Machine Strongly toward the stop (0.0/5.4/94.6)
+- **Day total: +8.48** on 2 trade(s). Checked 21 breakouts.
