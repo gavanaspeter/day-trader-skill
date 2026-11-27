@@ -105,3 +105,14 @@
 - skipped FLUT 09:50: skipped, Time Machine Leans toward the stop (14.0/51.6/34.4)
 - skipped DAR 09:50: skipped, Time Machine Strongly toward the stop (0.8/21.4/77.9)
 - **Day total: +25.61** on 3 trade(s). Checked 8 breakouts.
+
+### 2026-11-25 (list from 2026-11-24 close; shadow mode, no orders)
+- ENPH bought 09:50 at 19.53, stop 19.28, target 20.03, 38 shares, Time Machine Close to break-even (27.7/67.9/4.5): target, +19.00
+- FCX bought 10:00 at 46.16, stop 45.74, target 47.00, 16 shares, Time Machine Close to break-even (25.8/61.8/12.4): stop, -6.72
+- WEN bought 10:20 at 8.73, stop 8.63, target 8.93, 86 shares, Time Machine Close to break-even (21.5/49.3/29.2): flat 15:55, +13.33
+- skipped OXY 09:50: skipped, Time Machine Strongly toward the stop (3.9/32.5/63.6)
+- skipped EXE 09:50: skipped, Time Machine Strongly toward the stop (5.4/35.5/59.1)
+- skipped ADM 09:50: skipped, Time Machine Strongly toward the stop (4.7/42.6/52.7)
+- skipped FLUT 09:50: skipped, Time Machine Leans toward the stop (14.0/51.6/34.4)
+- skipped DAR 09:50: skipped, Time Machine Strongly toward the stop (0.8/21.3/77.9)
+- **Day total: +25.61** on 3 trade(s). Checked 8 breakouts.
