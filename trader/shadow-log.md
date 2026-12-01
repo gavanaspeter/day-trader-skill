@@ -124,3 +124,10 @@
 - skipped OXY 09:50: skipped, Time Machine Strongly toward the stop (3.7/34.0/62.4)
 - skipped EXE 09:50: skipped, Time Machine Strongly toward the stop (5.5/35.5/59.0)
 - **Day total: +25.61** on 3 trade(s). Checked 5 breakouts.
+
+### 2026-11-30 (list from 2026-11-27 close; shadow mode, no orders)
+- NRG bought 09:50 at 96.89, stop 95.83, target 99.01, 7 shares, Time Machine Close to break-even (28.4/63.4/8.1): stop, -7.42
+- WPM bought 10:10 at 130.48, stop 129.10, target 133.24, 5 shares, Time Machine Close to break-even (22.3/52.1/25.5): stop, -6.90
+- FER bought 10:40 at 60.83, stop 60.63, target 61.23, 12 shares, Time Machine Close to break-even (36.1/60.5/3.4): stop, -2.40
+- skipped FTNT 10:35: skipped, Time Machine Leans toward the stop (10.2/34.5/55.3)
+- **Day total: -16.72** on 3 trade(s). Checked 4 breakouts.
