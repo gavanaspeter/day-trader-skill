@@ -137,3 +137,7 @@
 - REPL bought 10:05 at 25.15, stop 24.74, target 25.97, 29 shares, Time Machine Close to break-even (30.3/62.1/7.6): stop, -11.89
 - ROIV bought 10:25 at 44.79, stop 44.43, target 45.51, 16 shares, Time Machine Close to break-even (29.0/61.1/9.9): target, +11.52
 - **Day total: -9.01** on 3 trade(s). Checked 3 breakouts.
+
+### 2026-12-03 (list from 2026-12-02 close; shadow mode, no orders)
+- SBUX bought 09:50 at 109.90, stop 108.97, target 111.76, 6 shares, Time Machine Close to break-even (21.4/52.5/26.0): flat 15:55, -4.80
+- **Day total: -4.80** on 1 trade(s). Checked 1 breakouts.
