@@ -145,3 +145,12 @@
 ### 2026-12-03 (list from 2026-12-02 close; shadow mode, no orders)
 - SBUX bought 09:50 at 109.90, stop 108.97, target 111.76, 6 shares, Time Machine Close to break-even (21.4/52.5/26.1): flat 15:55, -4.80
 - **Day total: -4.80** on 1 trade(s). Checked 1 breakouts.
+
+### 2026-12-04 (list from 2026-12-03 close; shadow mode, no orders)
+- GXO bought 09:50 at 60.33, stop 60.06, target 60.87, 12 shares, Time Machine Close to break-even (35.7/64.2/0.0): stop, -3.24
+- ED bought 10:05 at 121.91, stop 121.41, target 122.91, 6 shares, Time Machine Leans toward the target (36.2/49.6/14.1): stop, -3.00
+- SEI bought 11:35 at 72.71, stop 71.85, target 74.43, 10 shares, Time Machine Close to break-even (29.6/65.6/4.7): flat 15:55, -7.10
+- skipped VSXY 09:50: skipped, Time Machine Strongly toward the stop (4.7/30.8/64.5)
+- skipped VIRT 09:50: skipped, Time Machine Leans toward the stop (24.5/66.0/9.5)
+- skipped LRN 09:50: skipped, Time Machine Leans toward the stop (27.8/72.2/0.0)
+- **Day total: -13.34** on 3 trade(s). Checked 6 breakouts.
