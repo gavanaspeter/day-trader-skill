@@ -154,3 +154,13 @@
 - skipped VIRT 09:50: skipped, Time Machine Leans toward the stop (24.5/66.0/9.5)
 - skipped LRN 09:50: skipped, Time Machine Leans toward the stop (27.8/72.2/0.0)
 - **Day total: -13.34** on 3 trade(s). Checked 6 breakouts.
+
+### 2026-12-07 (list from 2026-12-04 close; shadow mode, no orders)
+- OMC bought 09:50 at 95.21, stop 94.84, target 95.95, 7 shares, Time Machine Close to break-even (36.3/63.5/0.2): stop, -2.59
+- skipped DOCU 09:50: skipped, Time Machine Strongly toward the stop (1.0/16.1/82.9)
+- skipped HOG 12:00: skipped, Time Machine Strongly toward the stop (3.8/25.5/70.7)
+- skipped BLBD 12:00: skipped, Time Machine no verdict (?)
+- skipped SWBI 12:10: skipped, Time Machine no verdict (?)
+- skipped VRDN 13:45: skipped, Time Machine Leans toward the stop (11.5/38.1/50.4)
+- skipped ETD 13:45: skipped, Time Machine Strongly toward the stop (3.4/48.5/48.1)
+- **Day total: -2.59** on 1 trade(s). Checked 7 breakouts.
