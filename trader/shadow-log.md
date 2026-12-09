@@ -164,3 +164,20 @@
 - skipped VRDN 13:45: skipped, Time Machine Leans toward the stop (11.5/38.1/50.4)
 - skipped ETD 13:45: skipped, Time Machine Strongly toward the stop (3.4/48.5/48.1)
 - **Day total: -2.59** on 1 trade(s). Checked 7 breakouts.
+
+### 2026-12-08 (list from 2026-12-07 close; shadow mode, no orders)
+- SOLV bought 09:50 at 88.40, stop 88.02, target 89.16, 8 shares, Time Machine Close to break-even (31.2/68.6/0.2): stop, -3.04
+- CLX bought 13:05 at 113.40, stop 112.78, target 114.64, 6 shares, Time Machine Close to break-even (21.2/50.1/28.6): flat 15:55, +0.36
+- skipped CSCO 09:50: skipped, Time Machine Strongly toward the stop (1.1/24.8/74.1)
+- skipped NOW 09:50: skipped, Time Machine Strongly toward the stop (6.3/44.4/49.3)
+- skipped S 09:50: skipped, Time Machine Strongly toward the stop (6.0/28.7/65.3)
+- skipped BAH 09:50: skipped, Time Machine Leans toward the stop (8.0/31.8/60.3)
+- skipped TEAM 09:50: skipped, Time Machine Strongly toward the stop (1.3/23.3/75.3)
+- skipped FRO 10:50: skipped, Time Machine Leans toward the stop (20.7/57.6/21.7)
+- skipped MNTN 10:55: skipped, Time Machine Strongly toward the stop (4.7/29.8/65.5)
+- skipped COGT 11:10: skipped, Time Machine Strongly toward the stop (0.0/1.4/98.6)
+- skipped ROIV 11:10: skipped, Time Machine Strongly toward the stop (7.0/34.6/58.3)
+- skipped RXST 11:10: skipped, Time Machine no verdict (?)
+- skipped UMBF 11:50: skipped, Time Machine Strongly toward the stop (7.0/32.2/60.8)
+- skipped ELAN 12:00: skipped, Time Machine Strongly toward the stop (3.7/28.3/68.0)
+- **Day total: -2.68** on 2 trade(s). Checked 14 breakouts.
