@@ -181,3 +181,12 @@
 - skipped UMBF 11:50: skipped, Time Machine Strongly toward the stop (7.0/32.2/60.8)
 - skipped ELAN 12:00: skipped, Time Machine Strongly toward the stop (3.7/28.3/68.0)
 - **Day total: -2.68** on 2 trade(s). Checked 14 breakouts.
+
+### 2026-12-09 (list from 2026-12-08 close; shadow mode, no orders)
+- CL bought 09:50 at 99.33, stop 98.78, target 100.43, 7 shares, Time Machine Close to break-even (23.4/52.3/24.2): stop, -3.85
+- skipped MSTR 09:50: skipped, Time Machine Leans toward the stop (24.1/66.1/9.8)
+- skipped AVAV 09:50: skipped, Time Machine Strongly toward the stop (0.5/16.5/83.0)
+- skipped BMNR 09:50: skipped, Time Machine Leans toward the stop (21.1/64.6/14.3)
+- skipped BEAM 11:25: skipped, Time Machine Leans toward the stop (10.2/34.9/54.9)
+- skipped ESTC 15:00: skipped, Time Machine Strongly toward the stop (3.1/22.5/74.4)
+- **Day total: -3.85** on 1 trade(s). Checked 6 breakouts.
