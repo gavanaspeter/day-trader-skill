@@ -190,3 +190,9 @@
 - skipped BEAM 11:25: skipped, Time Machine Leans toward the stop (10.2/34.9/54.9)
 - skipped ESTC 15:00: skipped, Time Machine Strongly toward the stop (3.1/22.5/74.4)
 - **Day total: -3.85** on 1 trade(s). Checked 6 breakouts.
+
+### 2026-12-10 (list from 2026-12-09 close; shadow mode, no orders)
+- NYT bought 09:50 at 74.24, stop 73.95, target 74.82, 10 shares, Time Machine Close to break-even (34.0/66.0/0.0): stop, -2.90
+- LSCC bought 10:10 at 141.09, stop 138.39, target 146.49, 5 shares, Time Machine Close to break-even (23.1/49.1/27.8): stop, -13.50
+- skipped MP 09:50: skipped, Time Machine Leans toward the stop (26.6/68.7/4.7)
+- **Day total: -16.40** on 2 trade(s). Checked 3 breakouts.
