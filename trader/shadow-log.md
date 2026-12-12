@@ -196,3 +196,11 @@
 - LSCC bought 10:10 at 141.09, stop 138.39, target 146.49, 5 shares, Time Machine Close to break-even (23.1/49.1/27.8): stop, -13.50
 - skipped MP 09:50: skipped, Time Machine Leans toward the stop (26.6/68.7/4.7)
 - **Day total: -16.40** on 2 trade(s). Checked 3 breakouts.
+
+### 2026-12-11 (list from 2026-12-10 close; shadow mode, no orders)
+- AMBA bought 09:50 at 31.40, stop 31.02, target 32.16, 23 shares, Time Machine Close to break-even (28.9/70.5/0.7): stop, -8.74
+- SNY bought 10:00 at 52.59, stop 52.48, target 52.81, 14 shares, Time Machine Close to break-even (30.7/69.3/0.0): stop, -1.54
+- SNEX bought 10:10 at 36.44, stop 36.29, target 36.74, 20 shares, Time Machine Close to break-even (28.9/71.1/0.0): stop, -3.00
+- skipped ATRO 10:05: skipped, Time Machine no verdict (?)
+- skipped DAKT 10:05: skipped, Time Machine no verdict (?)
+- **Day total: -13.28** on 3 trade(s). Checked 5 breakouts.
