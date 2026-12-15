@@ -204,3 +204,11 @@
 - skipped ATRO 10:05: skipped, Time Machine no verdict (?)
 - skipped DAKT 10:05: skipped, Time Machine no verdict (?)
 - **Day total: -13.28** on 3 trade(s). Checked 5 breakouts.
+
+### 2026-12-14 (list from 2026-12-11 close; shadow mode, no orders)
+- RBLX bought 09:50 at 74.15, stop 73.08, target 76.29, 10 shares, Time Machine Close to break-even (28.2/60.7/11.2): stop, -10.70
+- AEE bought 10:10 at 105.60, stop 105.13, target 106.54, 7 shares, Time Machine Close to break-even (27.1/50.4/22.5): target, +6.58
+- WEN bought 12:25 at 9.66, stop 9.58, target 9.82, 77 shares, Time Machine Close to break-even (26.9/47.6/25.5): flat 15:55, +0.38
+- skipped SKHY 09:50: skipped, Time Machine Leans toward the stop (12.6/54.3/33.1)
+- skipped C 09:50: skipped, Time Machine Leans toward the stop (19.9/70.8/9.3)
+- **Day total: -3.74** on 3 trade(s). Checked 5 breakouts.
