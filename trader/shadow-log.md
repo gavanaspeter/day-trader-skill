@@ -212,3 +212,13 @@
 - skipped SKHY 09:50: skipped, Time Machine Leans toward the stop (12.6/54.3/33.1)
 - skipped C 09:50: skipped, Time Machine Leans toward the stop (19.9/70.8/9.3)
 - **Day total: -3.74** on 3 trade(s). Checked 5 breakouts.
+
+### 2026-12-15 (list from 2026-12-14 close; shadow mode, no orders)
+- FE bought 09:50 at 44.56, stop 44.39, target 44.90, 16 shares, Time Machine Close to break-even (34.0/58.9/7.1): stop, -2.72
+- BBNX bought 10:05 at 22.23, stop 21.64, target 23.41, 33 shares, Time Machine Close to break-even (26.1/49.0/24.9): target, +38.94
+- skipped COP 09:50: skipped, Time Machine Leans toward the stop (18.3/54.3/27.4)
+- skipped PR 09:50: skipped, Time Machine Leans toward the stop (11.4/49.5/39.0)
+- skipped ATEC 13:00: skipped, Time Machine Strongly toward the stop (4.3/33.9/61.8)
+- skipped TVTX 14:10: skipped, Time Machine Leans toward the stop (11.1/42.2/46.7)
+- skipped HXL 14:15: skipped, Time Machine Leans toward the stop (11.0/43.3/45.8)
+- **Day total: +36.22** on 2 trade(s). Checked 7 breakouts.
