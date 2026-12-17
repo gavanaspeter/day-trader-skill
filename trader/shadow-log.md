@@ -222,3 +222,15 @@
 - skipped TVTX 14:10: skipped, Time Machine Leans toward the stop (11.1/42.2/46.7)
 - skipped HXL 14:15: skipped, Time Machine Leans toward the stop (11.0/43.3/45.8)
 - **Day total: +36.22** on 2 trade(s). Checked 7 breakouts.
+
+### 2026-12-16 (list from 2026-12-15 close; shadow mode, no orders)
+- CAKE bought 09:50 at 93.04, stop 92.50, target 94.12, 8 shares, Time Machine Close to break-even (29.8/70.2/0.0): target, +8.64
+- FISV bought 10:20 at 46.74, stop 46.44, target 47.34, 16 shares, Time Machine Close to break-even (28.1/66.8/5.1): flat 15:55, +6.48
+- skipped BNY 10:15: skipped, Time Machine Leans toward the stop (23.6/69.8/6.6)
+- skipped FULT 10:15: skipped, Time Machine Strongly toward the stop (7.2/57.2/35.5)
+- skipped SHOO 10:15: skipped, Time Machine Leans toward the stop (21.2/66.1/12.7)
+- skipped MFC 10:15: skipped, Time Machine Leans toward the stop (26.9/70.1/3.0)
+- skipped BLSH 10:15: skipped, Time Machine Leans toward the stop (19.2/62.9/17.8)
+- skipped FITB 10:20: skipped, Time Machine Leans toward the stop (22.6/73.6/3.8)
+- skipped ETR 10:20: skipped, Time Machine Leans toward the stop (8.0/34.2/57.8)
+- **Day total: +15.12** on 2 trade(s). Checked 9 breakouts.
