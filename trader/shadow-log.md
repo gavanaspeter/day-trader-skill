@@ -234,3 +234,9 @@
 - skipped FITB 10:20: skipped, Time Machine Leans toward the stop (22.6/73.6/3.8)
 - skipped ETR 10:20: skipped, Time Machine Leans toward the stop (8.0/34.2/57.8)
 - **Day total: +15.12** on 2 trade(s). Checked 9 breakouts.
+
+### 2026-12-17 (list from 2026-12-16 close; shadow mode, no orders)
+- CSCO bought 09:50 at 122.50, stop 121.36, target 124.78, 6 shares, Time Machine Close to break-even (22.2/55.8/22.0): target, +13.68
+- SMTC bought 11:20 at 125.23, stop 123.37, target 128.95, 6 shares, Time Machine Close to break-even (28.4/58.6/13.0): stop, -11.16
+- skipped NVDA 09:50: skipped, Time Machine Leans toward the stop (16.4/68.1/15.5)
+- **Day total: +2.52** on 2 trade(s). Checked 3 breakouts.
