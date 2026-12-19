@@ -240,3 +240,21 @@
 - SMTC bought 11:20 at 125.23, stop 123.37, target 128.95, 6 shares, Time Machine Close to break-even (28.4/58.6/13.0): stop, -11.16
 - skipped NVDA 09:50: skipped, Time Machine Leans toward the stop (16.4/68.1/15.5)
 - **Day total: +2.52** on 2 trade(s). Checked 3 breakouts.
+
+### 2026-12-18 (list from 2026-12-17 close; shadow mode, no orders)
+- CCI bought 09:50 at 89.36, stop 88.72, target 90.64, 8 shares, Time Machine Close to break-even (28.0/66.0/6.0): target, +10.24
+- EVRG bought 10:55 at 82.20, stop 81.86, target 82.88, 9 shares, Time Machine Close to break-even (21.8/50.3/27.9): stop, -3.06
+- skipped CSCO 09:50: skipped, Time Machine Strongly toward the stop (3.3/26.3/70.4)
+- skipped C 09:50: skipped, Time Machine Leans toward the stop (19.8/69.3/10.9)
+- skipped APH 09:50: skipped, Time Machine Leans toward the stop (26.3/70.1/3.5)
+- skipped RKLB 09:50: skipped, Time Machine Strongly toward the stop (5.5/36.5/58.0)
+- skipped WMB 09:50: skipped, Time Machine Strongly toward the stop (6.6/34.9/58.5)
+- skipped AKAM 09:50: skipped, Time Machine Leans toward the stop (12.6/49.3/38.1)
+- skipped MGNI 09:50: skipped, Time Machine Leans toward the stop (17.8/55.7/26.5)
+- skipped BB 09:50: skipped, Time Machine Strongly toward the stop (0.0/0.1/99.9)
+- skipped NCLH 09:50: skipped, Time Machine Leans toward the stop (6.9/27.7/65.5)
+- skipped NDAQ 09:50: skipped, Time Machine Leans toward the stop (17.8/59.0/23.1)
+- skipped CBRE 09:50: skipped, Time Machine Leans toward the stop (20.6/68.9/10.5)
+- skipped EXC 10:55: skipped, Time Machine Leans toward the stop (9.5/31.6/58.9)
+- skipped CORT 14:50: skipped, Time Machine Strongly toward the stop (7.9/42.5/49.6)
+- **Day total: +7.18** on 2 trade(s). Checked 15 breakouts.
