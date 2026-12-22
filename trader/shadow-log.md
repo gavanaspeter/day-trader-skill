@@ -258,3 +258,14 @@
 - skipped EXC 10:55: skipped, Time Machine Leans toward the stop (9.5/31.6/58.9)
 - skipped CORT 14:50: skipped, Time Machine Strongly toward the stop (7.9/42.5/49.6)
 - **Day total: +7.18** on 2 trade(s). Checked 15 breakouts.
+
+### 2026-12-21 (list from 2026-12-18 close; shadow mode, no orders)
+- CVNA bought 09:50 at 80.81, stop 80.34, target 81.75, 9 shares, Time Machine Close to break-even (35.5/64.5/0.0): target, +8.46
+- BEPC bought 10:05 at 36.65, stop 36.39, target 37.17, 20 shares, Time Machine Close to break-even (32.9/55.3/11.8): stop, -5.20
+- RBRK bought 10:35 at 137.23, stop 135.09, target 141.51, 5 shares, Time Machine Close to break-even (24.4/51.0/24.6): flat 15:55, +7.15
+- skipped RBLX 10:05: skipped, Time Machine Strongly toward the stop (3.3/23.4/73.4)
+- skipped ABT 10:05: skipped, Time Machine Leans toward the stop (16.8/54.0/29.2)
+- skipped AM 10:05: skipped, Time Machine Leans toward the stop (25.2/63.9/10.9)
+- skipped PWP 10:30: skipped, Time Machine Strongly toward the stop (2.8/27.7/69.5)
+- skipped PRGS 10:30: skipped, Time Machine no verdict (?)
+- **Day total: +10.41** on 3 trade(s). Checked 8 breakouts.
