@@ -269,3 +269,8 @@
 - skipped PWP 10:30: skipped, Time Machine Strongly toward the stop (2.8/27.7/69.5)
 - skipped PRGS 10:30: skipped, Time Machine no verdict (?)
 - **Day total: +10.41** on 3 trade(s). Checked 8 breakouts.
+
+### 2026-12-22 (list from 2026-12-21 close; shadow mode, no orders)
+- IRM bought 09:50 at 111.91, stop 111.38, target 112.97, 6 shares, Time Machine Close to break-even (34.6/65.3/0.0): target, +6.36
+- skipped SHEL 09:50: skipped, Time Machine Leans toward the stop (26.1/70.6/3.3)
+- **Day total: +6.36** on 1 trade(s). Checked 2 breakouts.
