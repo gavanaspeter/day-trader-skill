@@ -274,3 +274,15 @@
 - IRM bought 09:50 at 111.91, stop 111.38, target 112.97, 6 shares, Time Machine Close to break-even (34.6/65.3/0.0): target, +6.36
 - skipped SHEL 09:50: skipped, Time Machine Leans toward the stop (26.1/70.6/3.3)
 - **Day total: +6.36** on 1 trade(s). Checked 2 breakouts.
+
+### 2026-12-23 (list from 2026-12-22 close; shadow mode, no orders)
+- SE bought 09:50 at 75.77, stop 75.29, target 76.73, 9 shares, Time Machine Close to break-even (34.6/65.2/0.2): stop, -4.32
+- ADC bought 10:35 at 73.38, stop 73.20, target 73.74, 10 shares, Time Machine Close to break-even (34.5/64.9/0.6): stop, -1.80
+- skipped TEVA 10:25: skipped, Time Machine Leans toward the stop (22.3/59.6/18.1)
+- skipped KBH 10:35: skipped, Time Machine Strongly toward the stop (1.2/23.6/75.2)
+- skipped MP 11:35: skipped, Time Machine Strongly toward the stop (3.2/25.2/71.7)
+- skipped EOG 11:35: skipped, Time Machine Strongly toward the stop (3.8/41.0/55.1)
+- skipped CVI 11:35: skipped, Time Machine Leans toward the stop (26.0/69.2/4.8)
+- skipped COP 12:15: skipped, Time Machine Strongly toward the stop (4.0/36.2/59.7)
+- skipped CRCL 14:10: skipped, Time Machine Strongly toward the stop (2.9/30.0/67.1)
+- **Day total: -6.12** on 2 trade(s). Checked 9 breakouts.
