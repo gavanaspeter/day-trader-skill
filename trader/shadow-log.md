@@ -286,3 +286,11 @@
 - skipped COP 12:15: skipped, Time Machine Strongly toward the stop (4.0/36.2/59.7)
 - skipped CRCL 14:10: skipped, Time Machine Strongly toward the stop (2.9/30.0/67.1)
 - **Day total: -6.12** on 2 trade(s). Checked 9 breakouts.
+
+### 2026-12-23 (list from 2026-12-22 close; shadow mode, no orders)
+- SE bought 09:50 at 75.77, stop 75.29, target 76.73, 9 shares, Time Machine Close to break-even (34.5/65.3/0.2): stop, -4.32
+- RDDT bought 11:00 at 115.42, stop 114.39, target 117.48, 6 shares, Time Machine Close to break-even (28.3/66.8/4.8): stop, -6.18
+- skipped GME 09:50: skipped, Time Machine Leans toward the stop (20.9/56.0/23.1)
+- skipped TEVA 10:25: skipped, Time Machine Leans toward the stop (22.1/60.1/17.9)
+- skipped KBH 10:35: skipped, Time Machine Strongly toward the stop (1.5/24.0/74.5)
+- **Day total: -10.50** on 2 trade(s). Checked 5 breakouts.
