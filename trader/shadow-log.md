@@ -302,3 +302,16 @@
 - skipped TEVA 10:25: skipped, Time Machine Leans toward the stop (22.1/60.1/17.9)
 - skipped KBH 10:35: skipped, Time Machine Strongly toward the stop (1.5/24.0/74.5)
 - **Day total: -10.50** on 2 trade(s). Checked 5 breakouts.
+
+### 2026-12-28 (list from 2026-12-24 close; shadow mode, no orders)
+- O bought 09:50 at 60.26, stop 60.03, target 60.72, 12 shares, Time Machine Close to break-even (32.6/56.3/11.1): stop, -2.76
+- CORZ bought 10:15 at 11.56, stop 11.32, target 12.04, 64 shares, Time Machine Close to break-even (23.7/56.7/19.6): stop, -15.36
+- APO bought 11:55 at 116.72, stop 116.20, target 117.76, 6 shares, Time Machine Close to break-even (30.0/67.1/2.9): target, +6.24
+- skipped TPR 09:50: skipped, Time Machine Strongly toward the stop (2.1/34.4/63.5)
+- skipped NVT 10:05: skipped, Time Machine Leans toward the stop (26.5/73.5/0.0)
+- skipped CRWV 10:10: skipped, Time Machine Leans toward the stop (21.1/57.7/21.2)
+- skipped IREN 10:10: skipped, Time Machine Leans toward the stop (12.2/52.8/34.9)
+- skipped MCHP 10:15: skipped, Time Machine Leans toward the stop (26.7/73.3/0.0)
+- skipped BLSH 11:00: skipped, Time Machine Leans toward the stop (27.9/72.1/0.1)
+- skipped UGI 11:10: skipped, Time Machine Leans toward the stop (25.5/74.4/0.1)
+- **Day total: -11.88** on 3 trade(s). Checked 10 breakouts.
