@@ -315,3 +315,7 @@
 - skipped BLSH 11:00: skipped, Time Machine Leans toward the stop (27.9/72.1/0.1)
 - skipped UGI 11:10: skipped, Time Machine Leans toward the stop (25.5/74.4/0.1)
 - **Day total: -11.88** on 3 trade(s). Checked 10 breakouts.
+
+### 2026-12-29 (list from 2026-12-28 close; shadow mode, no orders)
+- S bought 09:50 at 35.49, stop 35.14, target 36.19, 21 shares, Time Machine Close to break-even (35.9/62.1/2.0): target, +14.70
+- **Day total: +14.70** on 1 trade(s). Checked 1 breakouts.
