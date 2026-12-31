@@ -319,3 +319,21 @@
 ### 2026-12-29 (list from 2026-12-28 close; shadow mode, no orders)
 - S bought 09:50 at 35.49, stop 35.14, target 36.19, 21 shares, Time Machine Close to break-even (35.9/62.1/2.0): target, +14.70
 - **Day total: +14.70** on 1 trade(s). Checked 1 breakouts.
+
+### 2026-12-30 (list from 2026-12-29 close; shadow mode, no orders)
+- APPN bought 09:55 at 58.25, stop 57.71, target 59.33, 12 shares, Time Machine Close to break-even (32.2/67.6/0.2): target, +12.96
+- skipped IONQ 09:50: skipped, Time Machine Leans toward the stop (16.1/51.8/32.0)
+- skipped S 09:50: skipped, Time Machine Strongly toward the stop (5.0/28.0/67.0)
+- skipped AKAM 09:50: skipped, Time Machine Leans toward the stop (22.3/57.1/20.6)
+- skipped BB 09:50: skipped, Time Machine Leans toward the stop (12.1/37.3/50.5)
+- skipped DT 09:50: skipped, Time Machine Leans toward the stop (15.2/49.8/34.9)
+- skipped WOLF 09:50: skipped, Time Machine Leans toward the stop (26.0/74.0/0.0)
+- skipped ARQQ 09:50: skipped, Time Machine Strongly toward the stop (5.9/34.9/59.2)
+- skipped KODK 09:50: skipped, Time Machine Strongly toward the stop (1.6/23.0/75.4)
+- skipped BLZE 09:50: skipped, Time Machine Leans toward the stop (20.9/64.4/14.7)
+- skipped FIG 09:55: skipped, Time Machine Leans toward the stop (27.2/70.5/2.3)
+- skipped ALM 09:55: skipped, Time Machine Leans toward the stop (26.4/67.8/5.8)
+- skipped NTSK 11:00: skipped, Time Machine Leans toward the stop (8.2/24.8/67.0)
+- skipped FRO 11:25: skipped, Time Machine Leans toward the stop (16.2/48.2/35.6)
+- skipped EXTR 11:55: skipped, Time Machine Leans toward the stop (9.8/27.9/62.3)
+- **Day total: +12.96** on 1 trade(s). Checked 15 breakouts.
