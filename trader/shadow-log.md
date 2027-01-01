@@ -337,3 +337,10 @@
 - skipped FRO 11:25: skipped, Time Machine Leans toward the stop (16.2/48.2/35.6)
 - skipped EXTR 11:55: skipped, Time Machine Leans toward the stop (9.8/27.9/62.3)
 - **Day total: +12.96** on 1 trade(s). Checked 15 breakouts.
+
+### 2026-12-31 (list from 2026-12-30 close; shadow mode, no orders)
+- RBLX bought 09:50 at 79.15, stop 78.64, target 80.17, 9 shares, Time Machine Close to break-even (31.6/68.4/0.0): stop, -4.59
+- skipped IMMX 11:40: skipped, Time Machine Strongly toward the stop (11.2/58.1/30.7)
+- skipped FLEX 14:10: skipped, Time Machine Leans toward the stop (22.2/60.9/16.9)
+- skipped OMER 15:20: skipped, Time Machine Strongly toward the stop (0.2/15.4/84.4)
+- **Day total: -4.59** on 1 trade(s). Checked 4 breakouts.
